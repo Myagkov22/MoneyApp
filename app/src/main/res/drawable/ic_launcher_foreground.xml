@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Монета: золотой круг с ободком и знаком гривны -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#F6C445"
+        android:pathData="M54,26a28,28 0,1 1,0 56a28,28 0,1 1,0 -56z" />
+    <path
+        android:fillColor="#E0A92A"
+        android:pathData="M54,31a23,23 0,1 1,0 46a23,23 0,1 1,0 -46z" />
+    <path
+        android:fillColor="#F6C445"
+        android:pathData="M54,34a20,20 0,1 1,0 40a20,20 0,1 1,0 -40z" />
+    <path
+        android:strokeColor="#8A5A00"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:pathData="M45,46 Q47,40 54,40 Q62,40 62,46 Q62,52 54,56 Q46,60 46,64 Q46,69 54,69 Q61,69 63,64 M42,52 L66,52 M42,59 L66,59" />
+</vector>
